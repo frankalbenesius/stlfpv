@@ -27,7 +27,7 @@
     body {
       min-height: 100vh;
       margin: 0;
-      padding: 28px 18px 48px;
+      padding: 18px;
       background: #111;
     }
 
@@ -35,31 +35,6 @@
       width: 100%;
       max-width: 560px;
       margin: 0 auto;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 28px;
-      color: #aaa;
-      font-size: 0.95rem;
-      text-decoration: none;
-    }
-
-    .back:hover,
-    .back:focus-visible {
-      color: #fff;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: clamp(2rem, 10vw, 2.75rem);
-      line-height: 1;
-    }
-
-    .intro {
-      margin: 0 0 28px;
-      color: #aaa;
-      line-height: 1.5;
     }
 
     .spots {
@@ -101,140 +76,67 @@
     }
 
     .coordinates {
-      margin: 5px 0 14px;
+      display: block;
+      margin: 5px 0 0;
       color: #999;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       font-size: 0.88rem;
     }
 
-    .map-options {
-      display: flex;
-      gap: 8px;
-    }
-
-    .map-options a {
-      display: inline-flex;
-      align-items: center;
-      min-height: 40px;
-      padding: 8px 12px;
-      border-radius: 7px;
-      background: #2a2a2a;
-      color: #ddd;
-      font-size: 0.9rem;
-      text-decoration: none;
-    }
-
-    .map-options a:hover,
-    .map-options a:focus-visible {
-      background: #3a3a3a;
-      color: #fff;
-    }
-
-    footer {
-      margin-top: 28px;
-      color: #777;
-      font-size: 0.82rem;
-      line-height: 1.5;
-    }
   </style>
 </head>
 <body>
   <main>
-    <a class="back" href="/">← STLFPV</a>
-    <h1>Flying Spots</h1>
-    <p class="intro">Frequent meetup spots around St. Louis. Tap a name for Google Maps or choose your preferred app.</p>
-
     <ul class="spots">
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.7339118%2C-90.2117098">
-          <span>Cementland</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Cementland<span class="coordinates">38.733912, -90.211710</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.733912, -90.211710</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.7339118%2C-90.2117098&amp;q=Cementland">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.7339118%2C-90.2117098">Google Maps</a>
-        </div>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6149816%2C-90.2389660">
-          <span>Compton Hill Water Tower</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Compton Hill Water Tower<span class="coordinates">38.614982, -90.238966</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.614982, -90.238966</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.6149816%2C-90.2389660&amp;q=Compton%20Hill%20Water%20Tower">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.6149816%2C-90.2389660">Google Maps</a>
-        </div>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6158213%2C-90.1884829">
-          <span>Iron Jungle</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Iron Jungle<span class="coordinates">38.615821, -90.188483</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.615821, -90.188483</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.6158213%2C-90.1884829&amp;q=Iron%20Jungle">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.6158213%2C-90.1884829">Google Maps</a>
-        </div>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6442222%2C-90.1836944">
-          <span>Peach Dome</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Peach Dome<span class="coordinates">38.644222, -90.183694</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.644222, -90.183694</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.6442222%2C-90.1836944&amp;q=Peach%20Dome">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.6442222%2C-90.1836944">Google Maps</a>
-        </div>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6373722%2C-90.1810833">
-          <span>Rootwad Park</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Rootwad Park<span class="coordinates">38.637372, -90.181083</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.637372, -90.181083</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.6373722%2C-90.1810833&amp;q=Rootwad%20Park">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.6373722%2C-90.1810833">Google Maps</a>
-        </div>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6467558%2C-90.1998822">
-          <span>Sk8 Liborius</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Sk8 Liborius<span class="coordinates">38.646756, -90.199882</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.646756, -90.199882</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.6467558%2C-90.1998822&amp;q=Sk8%20Liborius">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.6467558%2C-90.1998822">Google Maps</a>
-        </div>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6481390%2C-90.1902223">
-          <span>The Trestle</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Trestle<span class="coordinates">38.648139, -90.190222</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.648139, -90.190222</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.6481390%2C-90.1902223&amp;q=The%20Trestle">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.6481390%2C-90.1902223">Google Maps</a>
-        </div>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6061111%2C-90.2434722">
-          <span>Tower Grove Park</span><span class="arrow" aria-hidden="true">↗</span>
+          <span>Tower Grove Park<span class="coordinates">38.606111, -90.243472</span></span><span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <p class="coordinates">38.606111, -90.243472</p>
-        <div class="map-options">
-          <a href="https://maps.apple.com/?ll=38.6061111%2C-90.2434722&amp;q=Tower%20Grove%20Park">Apple Maps</a>
-          <a href="https://www.google.com/maps/search/?api=1&amp;query=38.6061111%2C-90.2434722">Google Maps</a>
-        </div>
       </li>
     </ul>
 
-    <footer>Confirm access, current conditions, and airspace before flying.</footer>
   </main>
 </body>
 </html>
