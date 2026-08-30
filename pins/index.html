@@ -46,10 +46,16 @@
     }
 
     .spot {
-      padding: 18px;
       border: 1px solid #2c2c2c;
       border-radius: 12px;
       background: #191919;
+      overflow: hidden;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .spot:hover {
+      border-color: #444;
+      background: #222;
     }
 
     .spot-title {
@@ -58,6 +64,7 @@
       justify-content: space-between;
       gap: 16px;
       min-height: 44px;
+      padding: 18px;
       color: #fff;
       font-size: 1.15rem;
       font-weight: 700;
@@ -66,7 +73,12 @@
 
     .spot-title:hover,
     .spot-title:focus-visible {
-      color: #f87171;
+      outline: none;
+    }
+
+    .spot:focus-within {
+      border-color: #f87171;
+      box-shadow: 0 0 0 2px #f8717140;
     }
 
     .arrow {
