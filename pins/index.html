@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#111111">
   <meta name="robots" content="noindex, nofollow, noarchive">
-  <title>Flying Spots - STLFPV</title>
+  <title>Pins - STLFPV</title>
   <meta name="description" content="Quick map links for frequently visited STLFPV flying spots around St. Louis.">
-  <meta property="og:title" content="STLFPV Flying Spots">
+  <meta property="og:title" content="Pins - STLFPV">
   <meta property="og:description" content="Quick map links for frequently visited STLFPV flying spots around St. Louis.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://stlfpv.com/pins/">
@@ -59,16 +59,31 @@
     }
 
     .spot-title {
-      display: flex;
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr) auto;
       align-items: center;
-      justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
       min-height: 44px;
       padding: 18px;
       color: #fff;
       font-size: 1.15rem;
       font-weight: 700;
       text-decoration: none;
+    }
+
+    .spot-icon {
+      display: grid;
+      width: 52px;
+      height: 52px;
+      place-items: center;
+      border-radius: 50%;
+      background: #2a2a2a;
+      font-size: 1.75rem;
+      line-height: 1;
+    }
+
+    .spot-name {
+      min-width: 0;
     }
 
     .spot-title:hover,
@@ -102,49 +117,65 @@
     <ul class="spots">
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.7339118%2C-90.2117098">
-          <span>Cementland<span class="coordinates">38.733912, -90.211710</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">🏰</span>
+          <span class="spot-name">Cementland<span class="coordinates">38.733912, -90.211710</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6149816%2C-90.2389660">
-          <span>Compton Hill Water Tower<span class="coordinates">38.614982, -90.238966</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">🐱</span>
+          <span class="spot-name">Compton Hill Water Tower<span class="coordinates">38.614982, -90.238966</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6158213%2C-90.1884829">
-          <span>Iron Jungle<span class="coordinates">38.615821, -90.188483</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">🌉</span>
+          <span class="spot-name">Iron Jungle<span class="coordinates">38.615821, -90.188483</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6442222%2C-90.1836944">
-          <span>Peach Dome<span class="coordinates">38.644222, -90.183694</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">🍑</span>
+          <span class="spot-name">Peach Dome<span class="coordinates">38.644222, -90.183694</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6373722%2C-90.1810833">
-          <span>Rootwad Park<span class="coordinates">38.637372, -90.181083</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">🐢</span>
+          <span class="spot-name">Rootwad Park<span class="coordinates">38.637372, -90.181083</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6467558%2C-90.1998822">
-          <span>Sk8 Liborius<span class="coordinates">38.646756, -90.199882</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">⛪</span>
+          <span class="spot-name">Sk8 Liborius<span class="coordinates">38.646756, -90.199882</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6481390%2C-90.1902223">
-          <span>Trestle<span class="coordinates">38.648139, -90.190222</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">🛤️</span>
+          <span class="spot-name">Trestle<span class="coordinates">38.648139, -90.190222</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
 
       <li class="spot">
         <a class="spot-title" href="https://www.google.com/maps/search/?api=1&amp;query=38.6061111%2C-90.2434722">
-          <span>Tower Grove Park<span class="coordinates">38.606111, -90.243472</span></span><span class="arrow" aria-hidden="true">↗</span>
+          <span class="spot-icon" aria-hidden="true">🐱</span>
+          <span class="spot-name">Tower Grove Park<span class="coordinates">38.606111, -90.243472</span></span>
+          <span class="arrow" aria-hidden="true">↗</span>
         </a>
       </li>
     </ul>
